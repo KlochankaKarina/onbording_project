@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Roboto"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Final Project</title>
+  </head>
+  <body>
+    <section class="header"></section>
+    <section class="header_mobile"></section>
+    <section class="content">
+      <div class="content_links">
+        <h1>Events near New York, NY</h1>
+        <h3>Events</h3>
+        <nav class="content_links_menu">
+          <ul class="content_links_menu__list">
+            <li class="content_links_menu__list_item">
+              <button
+                class="content_links_menu__list_item__btn"
+                data-filter="type"
+              >
+                Any type <i class="fa-solid fa-chevron-down"></i>
+              </button>
+            </li>
+            <li class="content_links_menu__list_item">
+              <button
+                class="content_links_menu__list_item__btn"
+                data-filter="distance"
+              >
+                Any distance
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+            </li>
+            <li class="content_links_menu__list_item">
+              <button
+                class="content_links_menu__list_item__btn"
+                data-filter="category"
+              >
+                Any category
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+            </li>
+            <li class="content_links_menu__list_item">
+              <button
+                class="content_links_menu__list_item__btn"
+                data-filter="date"
+              >
+                Any date <i class="fa-solid fa-chevron-down"></i>
+              </button>
+            </li>
+            <button class="content_links_menu__list_reset">
+              <i class="fas fa-undo"></i>
+            </button>
+          </ul>
+        </nav>
+        <ul class="content_links_menu__list_item_submenu" data-for="type">
+          <li><a href="#">Any type</a></li>
+          <li><a href="#">Offline</a></li>
+          <li><a href="#">Online</a></li>
+        </ul>
+        <ul class="content_links_menu__list_item_submenu" data-for="distance">
+          <li><a href="#">Any distance</a></li>
+          <li><a href="#">5 km</a></li>
+          <li><a href="#">10 km</a></li>
+          <li><a href="#">15 km</a></li>
+          <li><a href="#">25 km</a></li>
+          <li><a href="#">50 km</a></li>
+          <li><a href="#">75 km</a></li>
+          <li><a href="#">100 km</a></li>
+        </ul>
+        <ul class="content_links_menu__list_item_submenu" data-for="category">
+          <li><a href="#">Any category</a></li>
+          <li><a href="#">Social Activities</a></li>
+          <li><a href="#">Hobbies and Passions</a></li>
+          <li><a href="#">Health and Wellbeing</a></li>
+          <li><a href="#">Business</a></li>
+          <li><a href="#">Technology</a></li>
+        </ul>
+        <ul class="content_links_menu__list_item_submenu" data-for="date">
+          <input type="date" />
+        </ul>
+        <div class="events"></div>
+      </div>
+      <div class="content_right">
+        <p>Find events near</p>
+        <h4>New York, NY</h4>
+        <div class="content_right_wrapper">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d387193.35196272633!2d-73.97950600000001!3d40.697141499999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sTour%20operator%20Manhattan%20New%20York!5e0!3m2!1sde!2sde!4v1766928640459!5m2!1sde!2sde"
+            width="350"
+            height="285"
+            style="border-radius: 12px"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+          <button class="content_right_wrapper_button">
+            <a href="https://maps.app.goo.gl/rKRDCSqixvUw8ZRe7"
+              >Browse in map</a
+            >
+            <img src="./images/map.svg" alt="Browse in map" />
+          </button>
+        </div>
+      </div>
+    </section>
+    <section class="footer"></section>
+    <section class="footer_mobile"></section>
+    <script src="./include.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

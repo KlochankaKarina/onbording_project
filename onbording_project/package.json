@@ -1,0 +1,16 @@
+{
+  "name": "onbording_project",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "script.js",
+  "scripts": {
+    "sass": "sass --watch ./styles/input.scss ./styles/style.css"
+  },
+  "devDependencies": {
+    "gulp": "^5.0.1",
+    "gulp-file-include": "^2.3.0"
+  }
+}
